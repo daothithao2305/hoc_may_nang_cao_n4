@@ -1,0 +1,29 @@
+@import url('https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap');
+
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Be Vietnam Pro', sans-serif;
+
+  --color-ink: #14243e;
+  --color-muted: #4e6078;
+  --color-line: #e1e8f1;
+  --color-brand: #2157d6;
+  --color-navy: #101f3b;
+}
+
+@layer base {
+  body {
+    @apply bg-[#f4f7fb] font-sans text-sm text-ink;
+    margin: 0;
+    padding: 0;
+  }
+
+  button {
+    cursor: pointer;
+  }
+
+  select {
+    cursor: pointer;
+  }
+}
